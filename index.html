@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Luci Digital</title>
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<header class="main-header">
+    <div class="main-header__container">
+        <a href="#about" class="main-header__item">О нас</a>
+        <a href="#services" class="main-header__item">Услуги</a>
+        <a href="#portfolio" class="main-header__item">Портфолио</a>
+        <div class="main-header__item main-header__logo">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 1.21191C18.5554 1.21191 20.7623 4.64639 21.7972 9.61946C21.8581 9.91241 22.0874 10.1417 22.3803 10.2026C27.3534 11.2374 30.7879 13.4444 30.7879 15.9998C30.7879 18.6377 27.1279 20.9043 21.8937 21.8935C20.9045 27.1278 18.6379 30.7877 16 30.7877C13.362 30.7877 11.0954 27.1278 10.1062 21.8935C4.872 20.9043 1.2121 18.6377 1.2121 15.9998C1.2121 13.3618 4.872 11.0953 10.1062 10.1061C11.0954 4.87182 13.362 1.21191 16 1.21191Z" fill="white" />
+                <path d="M21.8937 21.8935C20.9045 27.1278 18.6379 30.7877 16 30.7877C13.362 30.7877 11.0954 27.1278 10.1062 21.8935M21.8937 21.8935C27.1279 20.9043 30.7879 18.6377 30.7879 15.9998C30.7879 13.4444 27.3534 11.2374 22.3803 10.2026C22.0874 10.1417 21.8581 9.91241 21.7972 9.61946C20.7623 4.64639 18.5554 1.21191 16 1.21191C13.362 1.21191 11.0954 4.87182 10.1062 10.1061M21.8937 21.8935C20.088 22.2348 18.0948 22.424 16 22.424C13.9051 22.424 11.912 22.2348 10.1062 21.8935M10.1062 10.1061C9.76497 11.9118 9.57573 13.9049 9.57573 15.9998C9.57573 18.0947 9.76497 20.0878 10.1062 21.8935M10.1062 10.1061C4.872 11.0953 1.2121 13.3618 1.2121 15.9998C1.2121 18.6377 4.872 20.9043 10.1062 21.8935" stroke="#080C14" stroke-width="1.98095" />
+            </svg>
+            <span>Luci Digital</span>
+        </div>
+        <a href="#compliance" class="main-header__item">Комплаенс</a>
+        <a href="#contacts" class="main-header__item">Контакты</a>
+        <button class="main-header__item main-header__lang" id="mainLangBtn">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_88_60)">
+                    <rect width="18" height="5.53846" fill="white" />
+                    <rect y="5.53857" width="18" height="6.92308" fill="#335FFF" />
+                    <rect y="12.4614" width="18" height="5.53846" fill="#EB3838" />
+                </g>
+                <defs>
+                    <clipPath id="clip0_88_60">
+                        <rect width="18" height="18" rx="6" fill="white" />
+                    </clipPath>
+                </defs>
+            </svg>
+            <span>RU</span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <!-- hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>
+                Разработка <span class="highlight-black">веб-платформ</span><br> и 
+                <span class="highlight-black">систем автоматизации</span>
+            </h1>
+            <p>Инженерный подход к сложным экосистемам. Прозрачный прайс-лист. Работаем в международном правовом поле</p>
+            <div class="hero-buttons">
+                <button class="btn-outline" id="heroDiscussBtn">
+                    <span class="btn-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="1.25" y="9" width="6" height="6" rx="3" fill="#080C14" />
+                            <rect x="15.25" y="1" width="6" height="6" rx="3" transform="rotate(90 15.25 1)" fill="#080C14" />
+                            <rect x="17.25" y="9" width="6" height="6" rx="3" fill="#080C14" />
+                            <rect x="15.25" y="17" width="6" height="6" rx="3" transform="rotate(90 15.25 17)" fill="#080C14" />
+                        </svg>
+                    </span>
+                    Обсудить проект
+                </button>
+                <button class="btn-outline" id="heroServicesBtn">Услуги</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- studio section -->
+    <div id="about" class="container">
+        <div class="studio-section">
+            <div class="studio-header">
+                <div class="studio-subtitle">О студии</div>
+                <div class="studio-title">Luci Digital</div>
+            </div>
+            <div class="studio-grid">
+                <!-- левый верхний -->
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="60" height="60" rx="26" fill="url(#paint0_radial_89_170)" />
+                            <rect x="15" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <rect x="37" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <defs>
+                                <radialGradient id="paint0_radial_89_170" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30 30) rotate(90) scale(30)">
+                                    <stop offset="0.495192" stop-color="#4093F7" />
+                                    <stop offset="1" stop-color="#6FB0FF" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="studio-card-content">
+                        <h3>Прозрачность</h3>
+                        <p>Рассчитываем цены исходя из математической модели</p>
+                    </div>
+                </div>
+                <!-- правый верхний -->
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="60" height="60" rx="26" fill="url(#paint0_radial_90_93)" />
+                            <rect x="15" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <rect x="37" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <defs>
+                                <radialGradient id="paint0_radial_90_93" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30 30) rotate(90) scale(30)">
+                                    <stop offset="0.495192" stop-color="#A2F740" />
+                                    <stop offset="1" stop-color="#BCFF6F" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="studio-card-content">
+                        <h3>Понятные технологии</h3>
+                        <p>Используем современный стек включая Next.js, FastAPI и другие</p>
+                    </div>
+                </div>
+                <!-- левый нижний -->
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="60" height="60" rx="26" fill="url(#paint0_radial_90_6)" />
+                            <rect x="15" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <rect x="37" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <defs>
+                                <radialGradient id="paint0_radial_90_6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30 30) rotate(90) scale(30)">
+                                    <stop offset="0.495192" stop-color="#F7A240" />
+                                    <stop offset="1" stop-color="#FFBC6F" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="studio-card-content">
+                        <h3>ТЗ — наше всё</h3>
+                        <p>Строим ровно то, что вам нужно, и помогаем с составлением ТЗ</p>
+                    </div>
+                </div>
+                <!-- правый нижний -->
+                <div class="studio-card">
+                    <div class="studio-card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="60" height="60" rx="26" fill="url(#paint0_radial_90_97)" />
+                            <rect x="15" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <rect x="37" y="20.5" width="8" height="20" rx="4" fill="white" />
+                            <defs>
+                                <radialGradient id="paint0_radial_90_97" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30 30) rotate(90) scale(30)">
+                                    <stop offset="0.495192" stop-color="#F75340" />
+                                    <stop offset="1" stop-color="#FF7D6F" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="studio-card-content">
+                        <h3>Юридическая лёгкость</h3>
+                        <p>Сами составим договор и поможем с оплатой в вашей стране</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- services section -->
+    <div id="services" class="container">
+        <div class="services-section">
+            <div class="services-header">
+                <div class="services-subtitle">Наши услуги</div>
+                <div class="services-title">Готовые и индивидуальные варианты</div>
+            </div>
+            <div class="services-grid">
+                <!-- зелёная карчтока-->
+                <div class="service-card service-card--green">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Только Дизайн (UI/UX)</h3>
+                        <p class="service-card__desc">Когда нужна визуальная концепция и проработка интерфейса без кода</p>
+                        <ul class="service-card__features">
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 13.7401C12.696 13.9157 12.3511 14.0081 12 14.0081C11.6489 14.0081 11.304 13.9157 11 13.7401L2.5 8.87014C2.3461 8.78292 2.21809 8.65644 2.12903 8.5036C2.03997 8.35076 1.99305 8.17703 1.99305 8.00014C1.99305 7.82324 2.03997 7.64951 2.12903 7.49667C2.21809 7.34383 2.3461 7.21735 2.5 7.13014L11 2.26014C11.304 2.0846 11.6489 1.99219 12 1.99219C12.3511 1.99219 12.696 2.0846 13 2.26014L21.5 7.13014C21.6539 7.21735 21.7819 7.34383 21.871 7.49667C21.96 7.64951 22.0069 7.82324 22.0069 8.00014C22.0069 8.17703 21.96 8.35076 21.871 8.5036C21.7819 8.65644 21.6539 8.78292 21.5 8.87014L13 13.7401Z" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 14.2852L21.5 15.1302C21.6539 15.2174 21.7819 15.3439 21.871 15.4967C21.96 15.6495 22.0069 15.8233 22.0069 16.0002C22.0069 16.1771 21.96 16.3508 21.871 16.5036C21.7819 16.6565 21.6539 16.7829 21.5 16.8702L13 21.7402C12.696 21.9157 12.3511 22.0081 12 22.0081C11.6489 22.0081 11.304 21.9157 11 21.7402L2.5 16.8702C2.3461 16.7829 2.21809 16.6565 2.12903 16.5036C2.03997 16.3508 1.99305 16.1771 1.99305 16.0002C1.99305 15.8233 2.03997 15.6495 2.12903 15.4967C2.21809 15.3439 2.3461 15.2174 2.5 15.1302L4 14.2852" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> До 3-х страниц</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 8V6C18 5.46957 17.7893 4.96086 17.4142 4.58579C17.0391 4.21071 16.5304 4 16 4H4C3.46957 4 2.96086 4.21071 2.58579 4.58579C2.21071 4.96086 2 5.46957 2 6V13C2 13.5304 2.21071 14.0391 2.58579 14.4142C2.96086 14.7893 3.46957 15 4 15H12" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M10 19V15.04V18.19" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M7 19H12" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 12H18C16.8954 12 16 12.8954 16 14V20C16 21.1046 16.8954 22 18 22H20C21.1046 22 22 21.1046 22 20V14C22 12.8954 21.1046 12 20 12Z" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Полный адаптив (320, 780, 1400)</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 14L16 10" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M3.34 19C2.46222 17.4798 2.00007 15.7553 2 13.9999C1.99993 12.2445 2.46195 10.52 3.33962 8.99973C4.21729 7.47948 5.47967 6.21705 6.99989 5.33932C8.52011 4.4616 10.2446 3.99951 12 3.99951C13.7554 3.99951 15.4799 4.4616 17.0001 5.33932C18.5203 6.21705 19.7827 7.47948 20.6604 8.99973C21.538 10.52 22.0001 12.2445 22 13.9999C21.9999 15.7553 21.5378 17.4798 20.66 19" stroke="#080C14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Сложность дизайна легкая</li>
+                        </ul>
+                    </div>
+                    <div class="service-card__pricing">
+                        <div class="price-old strike-green">9.000 ₽</div>
+                        <div class="price-new">8.280 ₽</div>
+                    </div>
+                    <button class="service-card__btn service-card__btn--dark">Заказать</button>
+                </div>
+                <!-- Синяя карточка -->
+                <div class="service-card service-card--blue">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Промо (Static)</h3>
+                        <p class="service-card__desc">Быстрый запуск лендинга за неделю с готовым дизайном и версткой</p>
+                        <ul class="service-card__features">
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 13.7401C12.696 13.9157 12.3511 14.0081 12 14.0081C11.6489 14.0081 11.304 13.9157 11 13.7401L2.49999 8.87014C2.34609 8.78292 2.21808 8.65644 2.12902 8.5036C2.03997 8.35076 1.99304 8.17703 1.99304 8.00014C1.99304 7.82324 2.03997 7.64951 2.12902 7.49667C2.21808 7.34383 2.34609 7.21735 2.49999 7.13014L11 2.26014C11.304 2.0846 11.6489 1.99219 12 1.99219C12.3511 1.99219 12.696 2.0846 13 2.26014L21.5 7.13014C21.6539 7.21735 21.7819 7.34383 21.871 7.49667C21.96 7.64951 22.0069 7.82324 22.0069 8.00014C22.0069 8.17703 21.96 8.35076 21.871 8.5036C21.7819 8.65644 21.6539 8.78292 21.5 8.87014L13 13.7401Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 14.2852L21.5 15.1302C21.6539 15.2174 21.7819 15.3439 21.871 15.4967C21.96 15.6495 22.0069 15.8233 22.0069 16.0002C22.0069 16.1771 21.96 16.3508 21.871 16.5036C21.7819 16.6565 21.6539 16.7829 21.5 16.8702L13 21.7402C12.696 21.9157 12.3511 22.0081 12 22.0081C11.6489 22.0081 11.304 21.9157 11 21.7402L2.49999 16.8702C2.34609 16.7829 2.21808 16.6565 2.12902 16.5036C2.03997 16.3508 1.99304 16.1771 1.99304 16.0002C1.99304 15.8233 2.03997 15.6495 2.12902 15.4967C2.21808 15.3439 2.34609 15.2174 2.49999 15.1302L3.99999 14.2852" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> До 3-х страниц</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 12L5.627 21.373C5.43001 21.57 5.19615 21.7264 4.93875 21.833C4.68136 21.9397 4.40547 21.9946 4.12685 21.9947C3.56415 21.9948 3.02445 21.7713 2.6265 21.3735C2.22854 20.9757 2.00492 20.4361 2.00482 19.8734C2.00473 19.3107 2.22817 18.771 2.626 18.373L12 9" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 15L22 11" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M21.5 11.5L19.586 9.586C19.2109 9.21101 19.0001 8.70239 19 8.172V7.828C18.9999 7.29761 18.7891 6.78899 18.414 6.414L16.757 4.757C15.6321 3.63232 14.1067 3.00034 12.516 3H9L10.243 4.243C11.3679 5.36812 11.9999 6.89397 12 8.485V10L14 12H15.172C15.7024 12.0001 16.211 12.2109 16.586 12.586L18.5 14.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Чистый HTML/CSS/JS</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4C2.89543 2 2 2.89543 2 4V8C2 9.10457 2.89543 10 4 10H20C21.1046 10 22 9.10457 22 8V4C22 2.89543 21.1046 2 20 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 14H4C2.89543 14 2 14.8954 2 16V20C2 21.1046 2.89543 22 4 22H20C21.1046 22 22 21.1046 22 20V16C22 14.8954 21.1046 14 20 14Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 6H6.01" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 18H6.01" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Настройка 1 формы обратной связи</li>
+                        </ul>
+                    </div>
+                    <div class="service-card__pricing">
+                        <div class="price-old strike-blue">23.400 ₽</div>
+                        <div class="price-new">21.528 ₽</div>
+                    </div>
+                    <button class="service-card__btn service-card__btn--light">Заказать</button>
+                </div>
+                <!-- Красная карта -->
+                <div class="service-card service-card--red">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Бизнес (App)</h3>
+                        <p class="service-card__desc">Сложный интерфейс и логика на современном стеке</p>
+                        <ul class="service-card__features">
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 13.7401C12.696 13.9157 12.3511 14.0081 12 14.0081C11.6489 14.0081 11.304 13.9157 11 13.7401L2.49999 8.87014C2.34609 8.78292 2.21808 8.65644 2.12902 8.5036C2.03997 8.35076 1.99304 8.17703 1.99304 8.00014C1.99304 7.82324 2.03997 7.64951 2.12902 7.49667C2.21808 7.34383 2.34609 7.21735 2.49999 7.13014L11 2.26014C11.304 2.0846 11.6489 1.99219 12 1.99219C12.3511 1.99219 12.696 2.0846 13 2.26014L21.5 7.13014C21.6539 7.21735 21.7819 7.34383 21.871 7.49667C21.96 7.64951 22.0069 7.82324 22.0069 8.00014C22.0069 8.17703 21.96 8.35076 21.871 8.5036C21.7819 8.65644 21.6539 8.78292 21.5 8.87014L13 13.7401Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 14.2852L21.5 15.1302C21.6539 15.2174 21.7819 15.3439 21.871 15.4967C21.96 15.6495 22.0069 15.8233 22.0069 16.0002C22.0069 16.1771 21.96 16.3508 21.871 16.5036C21.7819 16.6565 21.6539 16.7829 21.5 16.8702L13 21.7402C12.696 21.9157 12.3511 22.0081 12 22.0081C11.6489 22.0081 11.304 21.9157 11 21.7402L2.49999 16.8702C2.34609 16.7829 2.21808 16.6565 2.12902 16.5036C2.03997 16.3508 1.99304 16.1771 1.99304 16.0002C1.99304 15.8233 2.03997 15.6495 2.12902 15.4967C2.21808 15.3439 2.34609 15.2174 2.49999 15.1302L3.99999 14.2852" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> От 3-х до 7 страниц</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4C2.89543 2 2 2.89543 2 4V8C2 9.10457 2.89543 10 4 10H20C21.1046 10 22 9.10457 22 8V4C22 2.89543 21.1046 2 20 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 14H4C2.89543 14 2 14.8954 2 16V20C2 21.1046 2.89543 22 4 22H20C21.1046 22 22 21.1046 22 20V16C22 14.8954 21.1046 14 20 14Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 6H6.01" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 18H6.01" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> до 5 функций бэкенда</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12V4.00001C4 3.46957 4.21071 2.96087 4.58579 2.58579C4.96086 2.21072 5.46957 2.00001 6 2.00001H14C14.3169 1.99923 14.6308 2.06122 14.9236 2.18239C15.2164 2.30357 15.4823 2.48153 15.706 2.70601L19.294 6.29401C19.5185 6.51768 19.6964 6.78359 19.8176 7.0764C19.9388 7.36921 20.0008 7.68312 20 8.00001V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 2V7C14 7.26522 14.1054 7.51957 14.2929 7.70711C14.4804 7.89464 14.7348 8 15 8H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M10 17.8429L13.033 16.0879C13.1309 16.0297 13.2425 15.9987 13.3564 15.9981C13.4703 15.9974 13.5823 16.0271 13.6808 16.0842C13.7794 16.1413 13.8609 16.2236 13.917 16.3227C13.9731 16.4218 14.0018 16.5341 14 16.6479V21.3519C13.9987 21.4646 13.9681 21.575 13.9113 21.6723C13.8545 21.7697 13.7733 21.8505 13.6758 21.907C13.5783 21.9635 13.4677 21.9936 13.355 21.9945C13.2424 21.9953 13.1314 21.9669 13.033 21.9119L10 20.1569" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M9 16H4C3.44772 16 3 16.4477 3 17V21C3 21.5523 3.44772 22 4 22H9C9.55228 22 10 21.5523 10 21V17C10 16.4477 9.55228 16 9 16Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Анимации для всех страниц</li>
+                            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 12H10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 8H10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 17V5C19 4.46957 18.7893 3.96086 18.4142 3.58579C18.0391 3.21071 17.5304 3 17 3H4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 21H20C20.5304 21 21.0391 20.7893 21.4142 20.4142C21.7893 20.0391 22 19.5304 22 19V18C22 17.7348 21.8946 17.4804 21.7071 17.2929C21.5196 17.1054 21.2652 17 21 17H11C10.7348 17 10.4804 17.1054 10.2929 17.2929C10.1054 17.4804 10 17.7348 10 18V19C10 19.5304 9.78929 20.0391 9.41421 20.4142C9.03914 20.7893 8.53043 21 8 21ZM8 21C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5C6 4.46957 5.78929 3.96086 5.41421 3.58579C5.03914 3.21071 4.53043 3 4 3C3.46957 3 2.96086 3.21071 2.58579 3.58579C2.21071 3.96086 2 4.46957 2 5V7C2 7.26522 2.10536 7.51957 2.29289 7.70711C2.48043 7.89464 2.73478 8 3 8H6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg> Создание документации проекта</li>
+                        </ul>
+                    </div>
+                    <div class="service-card__pricing">
+                        <div class="price-old strike-red">80.400 ₽</div>
+                        <div class="price-new">73.968 ₽</div>
+                    </div>
+                    <button class="service-card__btn service-card__btn--light">Заказать</button>
+                </div>
+            </div>
+
+            <!-- скидка 8% -->
+            <div class="discount-wrapper">
+                <div class="discount-badge">
+                    <div class="discount-badge__inner">
+                        <div class="discount-corner discount-corner--left">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20H20L0 0V20Z" fill="white" />
+                            </svg>
+                        </div>
+                        <span class="discount-percent">8%</span>
+                        <div class="discount-corner discount-corner--right">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 0H0L20 20V0Z" fill="white" />
+                            </svg>
+                        </div>
+                    </div>
+                    <span class="discount-text">скидка на готовые пакеты</span>
+                </div>
+            </div>
+
+            <div class="services-bottom-buttons">
+                <button class="btn-services btn-services--dark">Обсудить проект</button>
+                <button class="btn-services btn-services--outline">Рассчитать проект (скоро)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- portfolio section -->
+    <div id="portfolio" class="container">
+        <div class="portfolio-section">
+            <div class="portfolio-header">
+                <div class="portfolio-subtitle">Портфолио</div>
+                <div class="portfolio-title">Собрали лучшие проекты</div>
+            </div>
+            <div class="portfolio-grid">
+
+                <!-- EnergyStart -->
+                <div class="portfolio-item">
+                    <div class="portfolio-item__header">
+                        <h3 class="portfolio-item__title">EnergyStart</h3>
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.33331 9.3335H22.6666V22.6668" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.33331 22.6668L22.6666 9.3335" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="portfolio-item__image">
+                        <img src="/иконки/energystart.svg" alt="EnergyStart" width="578" height="325">
+                    </div>
+                    <div class="portfolio-item__desc">
+                        Сайт разработанный для инновационной компании по разработке систем увеличения эффективности энергоэффективности многоквартирных домов
+                    </div>
+                    <div class="portfolio-item__tags">
+                        <span class="tag">Новости</span>
+                        <span class="tag">Обратная связь</span>
+                        <span class="tag">Flask</span>
+                    </div>
+                </div>
+
+                <!-- Oasis -->
+                <div class="portfolio-item">
+                    <div class="portfolio-item__header">
+                        <h3 class="portfolio-item__title">Oasis</h3>
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.33331 9.3335H22.6666V22.6668" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.33331 22.6668L22.6666 9.3335" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="portfolio-item__image">
+                        <img src="/иконки/Oasis.svg" alt="Oasis" width="578" height="325">
+                    </div>
+                    <div class="portfolio-item__desc">
+                        Сайт для компании по озеленению и благоустройству. Разработан AI-бот помощник который может рассчитывать цену и направлять на услуги компании
+                    </div>
+                    <div class="portfolio-item__tags">
+                        <span class="tag">Бриф</span>
+                        <span class="tag">Обратная связь</span>
+                        <span class="tag">AI-бот</span>
+                        <span class="tag">Astro.js</span>
+                    </div>
+                </div>
+
+                <!-- Rosdk (третий) -->
+                <div class="portfolio-item portfolio-item--tall">
+                    <div class="portfolio-item__header">
+                        <h3 class="portfolio-item__title">Rosdk</h3>
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.33331 9.3335H22.6666V22.6668" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.33331 22.6668L22.6666 9.3335" stroke="black" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="portfolio-item__image">
+                        <img src="/иконки/rosdk.svg" alt="Rosdk" width="578" height="325">
+                    </div>
+                    <div class="portfolio-item__desc">
+                        Web-платформа разработанная некоммерческой организации Российское Содружество Колледжей. Имеет обширный функционал и микросервисную архитектуру
+                    </div>
+                    <div class="portfolio-item__tags">
+                        <span class="tag">Авторизация</span>
+                        <span class="tag">Профиль</span>
+                        <span class="tag">4+ функций системы</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Next.JS</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Микросервисы</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- legal section -->
+    <div id="compliance" class="container">
+        <div class="legal-section">
+            <div class="legal-header">
+                <div class="legal-subtitle">Юридическая информация</div>
+                <div class="legal-title">Комплаенс</div>
+            </div>
+
+            <div class="legal-content">
+                <div class="legal-text">
+                    <p>Мы ценим юридическую чистоту так же высоко, как чистоту кода.<br>
+                    Наша студия работает по всему миру, обеспечивая клиентам комфортную среду для расчетов и документооборота. Мы не просто исполнители, а надежный партнер, который берет на себя все бюрократические процессы.</p>
+                    <p>Для вашего удобства мы поддерживаем две основные операционные зоны. Вы можете заключить договор с нашим юридическим лицом в <strong>России (ООО)</strong> или в <strong>Сербии (ДОО)</strong>. Это позволяет нам принимать платежи как в рублях, так и в иностранной валюте (RSD, EUR, USD) без лишних комиссий и сложностей с валютным контролем.</p>
+                </div>
+
+                <div class="legal-cards">
+                    <div class="legal-card">
+                        <h3>Составление документов</h3>
+                        <p>Берем составление документов на себя. От помощи с ТЗ, заканчивая подробной сметой и актов оказания услуг.</p>
+                    </div>
+
+                    <div class="legal-card">
+                        <h3>Оплата</h3>
+                        <p>Оплачивайте в удобной для вас форме одними из популярных валют (RSD, EUR, USD) на наши счета в РФ или Сербии.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="legal-note">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 1.21191C18.5554 1.21191 20.7624 4.64639 21.7972 9.61946C21.8581 9.91241 22.0874 10.1417 22.3803 10.2026C27.3534 11.2374 30.7879 13.4444 30.7879 15.9998C30.7879 18.6377 27.128 20.9043 21.8938 21.8935C20.9045 27.1278 18.638 30.7877 16 30.7877C13.3621 30.7877 11.0955 27.1278 10.1063 21.8935C4.87203 20.9043 1.21213 18.6377 1.21213 15.9998C1.21213 13.3618 4.87203 11.0953 10.1063 10.1061C11.0955 4.87182 13.3621 1.21191 16 1.21191Z" fill="white" />
+                    <path d="M21.8938 21.8935C20.9045 27.1278 18.638 30.7877 16 30.7877C13.3621 30.7877 11.0955 27.1278 10.1063 21.8935M21.8938 21.8935C27.128 20.9043 30.7879 18.6377 30.7879 15.9998C30.7879 13.4444 27.3534 11.2374 22.3803 10.2026C22.0874 10.1417 21.8581 9.91241 21.7972 9.61946C20.7624 4.64639 18.5554 1.21191 16 1.21191C13.3621 1.21191 11.0955 4.87182 10.1063 10.1061M21.8938 21.8935C20.088 22.2348 18.0949 22.424 16 22.424C13.9051 22.424 11.912 22.2348 10.1063 21.8935M10.1063 10.1061C9.765 11.9118 9.57576 13.9049 9.57576 15.9998C9.57576 18.0947 9.765 20.0878 10.1063 21.8935M10.1063 10.1061C4.87203 11.0953 1.21213 13.3618 1.21213 15.9998C1.21213 18.6377 4.87203 20.9043 10.1063 21.8935" stroke="#080C14" stroke-width="1.98095" />
+                </svg>
+                <span>* В данный момент работаем по самозанятости. ООО и ДОО внедрим через некоторое время</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact section -->
+    <div id="contacts" class="container">
+        <div class="contact-section">
+            <div class="contact-header">
+                <div class="contact-subtitle">Контакты</div>
+                <div class="contact-title">Давайте знакомиться</div>
+            </div>
+            <!-- иконка тг с макета -->
+            <div class="contact-icon">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="60" height="60" rx="26" fill="url(#paint0_radial_104_107)" />
+                    <rect x="15" y="20.5" width="8" height="20" rx="4" fill="white" />
+                    <rect x="37" y="20.5" width="8" height="20" rx="4" fill="white" />
+                    <defs>
+                        <radialGradient id="paint0_radial_104_107" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30 30) rotate(90) scale(30)">
+                            <stop offset="0.495192" stop-color="#4093F7" />
+                            <stop offset="1" stop-color="#6FB0FF" />
+                        </radialGradient>
+                    </defs>
+                </svg>
+            </div>
+            <!-- блоки -->
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <a href="mailto:hi@luci-digital.com" class="contact-link">hi@luci-digital.com</a>
+                </div>
+
+                <div class="contact-card">
+                    <a href="tel:+79955376981" class="contact-link">8 (995) 537-69-81</a>
+                </div>
+
+                <div class="contact-card contact-card--telegram">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 0C8.059 0 0 8.059 0 18C0 27.941 8.059 36 18 36C27.941 36 36 27.941 36 18C36 8.059 27.941 0 18 0Z" fill="#26A5E4" />
+                        <path d="M26.156 11.849L23.401 25.011C23.174 25.959 22.558 26.211 21.771 25.756L17.36 22.468L15.236 24.513C14.99 24.759 14.79 24.959 14.326 24.959L14.666 20.459L23.312 12.539C23.716 12.184 23.23 11.984 22.689 12.339L12.109 19.029L7.788 17.639C6.865 17.329 6.846 16.694 7.978 16.239L24.645 9.494C25.432 9.139 26.428 9.719 26.156 11.849Z" fill="white" />
+                    </svg>
+                    <a href="https://t.me/Mars_Lucifer" target="_blank" class="contact-link">@Mars_Lucifer</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Container -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-col footer-col--left">
+                <div class="footer-logo">
+                    <!-- иконка -->
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 1.21191C18.5554 1.21191 20.7624 4.64639 21.7972 9.61946C21.8581 9.91241 22.0874 10.1417 22.3803 10.2026C27.3534 11.2374 30.7879 13.4444 30.7879 15.9998C30.7879 18.6377 27.128 20.9043 21.8937 21.8935C20.9045 27.1278 18.638 30.7877 16 30.7877C13.3621 30.7877 11.0955 27.1278 10.1063 21.8935C4.87203 20.9043 1.21212 18.6377 1.21212 15.9998C1.21212 13.3618 4.87203 11.0953 10.1063 10.1061C11.0955 4.87182 13.3621 1.21191 16 1.21191Z" fill="white" />
+                        <path d="M21.8937 21.8935C20.9045 27.1278 18.638 30.7877 16 30.7877C13.3621 30.7877 11.0955 27.1278 10.1063 21.8935M21.8937 21.8935C27.128 20.9043 30.7879 18.6377 30.7879 15.9998C30.7879 13.4444 27.3534 11.2374 22.3803 10.2026C22.0874 10.1417 21.8581 9.91241 21.7972 9.61946C20.7624 4.64639 18.5554 1.21191 16 1.21191C13.3621 1.21191 11.0955 4.87182 10.1063 10.1061M21.8937 21.8935C20.088 22.2348 18.0949 22.424 16 22.424C13.9051 22.424 11.912 22.2348 10.1063 21.8935M10.1063 10.1061C9.76499 11.9118 9.57576 13.9049 9.57576 15.9998C9.57576 18.0947 9.76499 20.0878 10.1063 21.8935M10.1063 10.1061C4.87203 11.0953 1.21212 13.3618 1.21212 15.9998C1.21212 18.6377 4.87203 20.9043 10.1063 21.8935" stroke="#080C14" stroke-width="1.98095" />
+                    </svg>
+                    <span>Luci Digital</span>
+                </div>
+                <p class="footer-desc">Инженерная разработка цифровых систем. От ТЗ до запуска</p>
+            </div>
+
+            <div class="footer-col footer-col--center">
+                <h3 class="footer-heading">Контакты</h3>
+                <div class="footer-contacts-list">
+                    <a href="mailto:hi@luci-digital.com" class="footer-contact-item">hi@luci-digital.com</a>
+                    <a href="tel:+79955376981" class="footer-contact-item">8 (995) 537-69-81</a>
+                    <div class="footer-contact-item footer-telegram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.372 0 0 5.372 0 12C0 18.628 5.372 24 12 24C18.628 24 24 18.628 24 12C24 5.372 18.628 0 12 0Z" fill="#26A5E4" />
+                            <path d="M17.437 7.899L15.6 16.674C15.449 17.306 15.038 17.474 14.514 17.17L11.573 15.312L10.157 16.676C9.993 16.839 9.86 16.972 9.55 16.972L9.777 13.972L15.541 8.359C15.81 8.122 15.487 7.989 15.126 8.226L8.072 12.686L5.192 11.759C4.576 11.552 4.564 11.129 5.318 10.826L16.43 6.329C16.954 6.092 17.616 6.479 17.437 7.899Z" fill="white" />
+                        </svg>
+                        <span>@Mars_Lucifer</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-col footer-col--right">
+                <h3 class="footer-heading">Юр. информация</h3>
+                <div class="footer-legal-list">
+                    <p class="footer-legal-item">ИНН: 310260309003</p>
+                    <p class="footer-legal-item">ФИО: Рыбалко Никита Станиславович</p>
+                </div>
+                <div class="footer-copyright-wrapper">
+                    <p class="footer-copyright">© 2026 Luci Digital. Все права защищены. Разработка ведется в соответствии с налоговым режимом НПД</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
